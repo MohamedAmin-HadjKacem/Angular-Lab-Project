@@ -1,0 +1,56 @@
+<div class="stats-row">
+  <mat-card>
+    <mat-card-title>MEMBERS</mat-card-title>
+    <mat-card-content>{{ NbMembers }}</mat-card-content>
+  </mat-card>
+
+  <mat-card>
+    <mat-card-title>ARTICLES</mat-card-title>
+    <mat-card-content>{{ NbArticles }}</mat-card-content>
+  </mat-card>
+
+  <mat-card>
+    <mat-card-title>TOOLS</mat-card-title>
+    <mat-card-content>{{ NbTools }}</mat-card-content>
+  </mat-card>
+
+  <mat-card>
+    <mat-card-title>EVENTS</mat-card-title>
+    <mat-card-content>{{ NbEvents }}</mat-card-content>
+  </mat-card>
+</div>
+
+<div class="charts-row">
+  <div class="chart-container">
+    <canvas baseChart
+            [type]="'line'"
+            [datasets]="chartDataLine"
+            [labels]="chartLabelsLine"
+            [options]="chartOptionsLine">
+    </canvas>
+  </div>
+  <div class="chart-container">
+    <canvas baseChart
+            [type]="'pie'"
+            [datasets]="chartDataPie"
+            [labels]="chartLabelsPie"
+            [options]="chartOptionsPie">
+    </canvas>
+  </div>
+  <div class="chart-container">
+    <canvas baseChart
+            [type]="'doughnut'"
+            [datasets]="chartDataDoughnut"
+            [labels]="chartLabelsDoughnut"
+            [options]="chartOptionsDoughnut">
+    </canvas>
+  </div>
+  <div class="chart-container">
+    <canvas baseChart
+            [type]="'bar'"
+            [datasets]="chartDataBar"
+            [labels]="chartLabelsBar"
+            [options]="chartOptionsBar">
+    </canvas>
+  </div>
+</div>

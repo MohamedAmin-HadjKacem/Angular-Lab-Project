@@ -1,0 +1,25 @@
+table {
+  width: 100%;
+}
+
+.container {
+  display: flex;
+  justify-content: flex-end; /* Aligne le bouton à droite */
+  margin-bottom: 10px; /* Espace entre le bouton et la table */
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #45a049;  /* Couleur de fond verte */
+  color: white;  /* Texte en blanc */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #4e8651;  /* Légèrement plus foncé au survol */
+}

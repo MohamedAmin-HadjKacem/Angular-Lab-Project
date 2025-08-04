@@ -1,0 +1,99 @@
+/* dashboard.component.css */
+
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+mat-card {
+  min-width: 0;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  border: 1px solid #eaeaea;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+mat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+mat-card-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748B; /* slate-500 */
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+mat-card-content {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1E293B; /* slate-800 */
+}
+
+/* NEW: Charts container that places them side by side */
+.charts-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.chart-container {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  border: 1px solid #eaeaea;
+  height: 250px;
+}
+
+/* Couleurs d'accent pour chaque carte */
+mat-card:nth-child(1) {
+  border-top: 3px solid #3B82F6; /* blue-500 */
+}
+
+mat-card:nth-child(2) {
+  border-top: 3px solid #10B981; /* emerald-500 */
+}
+
+mat-card:nth-child(3) {
+  border-top: 3px solid #F59E0B; /* amber-500 */
+}
+
+mat-card:nth-child(4) {
+  border-top: 3px solid #EF4444; /* red-500 */
+}
+
+/* Ajustements responsive */
+@media (max-width: 900px) {
+  .stats-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .charts-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .stats-row {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-container {
+    height: 200px;
+  }
+}
